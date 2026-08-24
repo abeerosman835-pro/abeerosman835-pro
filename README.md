@@ -1,16 +1,85 @@
-## Hi there 👋
+# Hi, I'm Abeer 👋
 
-<!--
-**abeerosman835-pro/abeerosman835-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💊 Pharmacist | 👩‍🏫 Teacher | 💻 Front-End Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🌷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Pharmacist and Teacher with a growing passion for Technology, Web Development, and Multimedia.
+
+I enjoy combining my background in healthcare and education with my skills in technology to create useful, creative, and interactive digital experiences.
+
+---
+
+## 👩‍💻 About Me
+
+- 💊 Pharmacist
+- 👩‍🏫 Teacher
+- 💻 Interested in Web Development
+- 🎨 Multimedia Experience
+- 🌐 Learning and building with HTML, CSS & JavaScript
+- 📚 Passionate about Education & Technology
+- 🚀 Always learning something new
+
+---
+
+## 🛠️ Skills & Technologies
+
+### 💻 Web Development
+- HTML5
+- CSS3
+- JavaScript
+
+### 🎨 Multimedia
+- Multimedia Design
+- Graphic Design
+- Digital Content Creation
+
+### 💊 Healthcare
+- Pharmacy
+- Clinical Pharmacy
+- Pharmacology
+- Medication & Patient Care
+
+### 📚 Education
+- Teaching
+- Lesson Planning
+- Educational Content
+- Classroom Activities
+
+---
+
+## 🌱 Currently Learning
+
+- JavaScript
+- Front-End Development
+- Git & GitHub
+- Web Design
+- Computer Science
+
+---
+
+## 🎯 My Goal
+
+To combine **Pharmacy, Education, and Technology** to create meaningful and innovative digital solutions.
+
+---
+
+## 📂 Featured Projects
+
+🔹 **Web Development Projects**  
+Websites and interactive pages built with HTML, CSS and JavaScript.
+
+🔹 **Educational Projects**  
+Digital educational materials and classroom resources.
+
+🔹 **Multimedia Projects**  
+Creative designs and digital content.
+
+---
+
+## 📫 Connect With Me
+📧 **Email:** abeerosman835@gmail.com
+
+---
+
+### ✨ "Learning, creating, and growing every day." ✨
